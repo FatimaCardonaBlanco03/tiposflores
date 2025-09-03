@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>6 Tipos de Flores</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f8f8ff;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #e0aaff;
+            color: #fff;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.2rem;
+        }
+        .flowers-list {
+            max-width: 700px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: #fff;
+            border-radius: 1rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        .flower {
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: flex-start;
+        }
+        .flower img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 1rem;
+            margin-right: 1rem;
+            border: 2px solid #e0aaff;
+        }
+        .flower-info {
+            flex: 1;
+        }
+        .flower-name {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #7c43bd;
+            margin-bottom: 0.5rem;
+        }
+        .flower-desc {
+            font-size: 1rem;
+            color: #333;
+        }
+        @media (max-width: 600px) {
+            .flowers-list {
+                padding: 1rem;
+            }
+            .flower {
+                flex-direction: column;
+                align-items: center;
+            }
+            .flower img {
+                margin: 0 0 1rem 0;
+            }
+            .flower-name {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>6 Tipos de Flores y sus Descripciones</h1>
+        <p>Conoce seis flores fascinantes y sus características principales.</p>
+    </header>
+    <main>
+        <section class="flowers-list">
+            <div class="flower">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Rosa">
+                <div class="flower-info">
+                    <div class="flower-name">Rosa</div>
+                    <div class="flower-desc">
+                        La rosa es símbolo de amor y belleza. Se presenta en una gran variedad de colores y aromas, siendo muy popular en jardines y arreglos florales.
+                    </div>
+                </div>
+            </div>
+            <div class="flower">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=600&q=80" alt="Girasol">
+                <div class="flower-info">
+                    <div class="flower-name">Girasol</div>
+                    <div class="flower-desc">
+                        El girasol es conocido por su gran tamaño y por seguir la trayectoria del sol. Sus pétalos amarillos brillantes hacen que destaque en cualquier paisaje.
+                    </div>
+                </div>
+            </div>
+            <div class="flower">
+                <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=600&q=80" alt="Lirio">
+                <div class="flower-info">
+                    <div class="flower-name">Lirio</div>
+                    <div class="flower-desc">
+                        Los lirios tienen elegantes flores en forma de trompeta y existen en muchos colores. Son símbolo de pureza y suelen utilizarse en celebraciones especiales.
+                    </div>
+                </div>
+            </div>
+            <div class="flower">
+                <img src="https://images.unsplash.com/photo-1454023492550-5696f8ff10e1?auto=format&fit=crop&w=600&q=80" alt="Tulipán">
+                <div class="flower-info">
+                    <div class="flower-name">Tulipán</div>
+                    <div class="flower-desc">
+                        El tulipán es una flor originaria de Turquía pero muy asociada a los Países Bajos. Destacan por sus formas simples y colores vibrantes.
+                    </div>
+                </div>
+            </div>
+            <div class="flower">
+                <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?auto=format&fit=crop&w=600&q=80" alt="Orquídea">
+                <div class="flower-info">
+                    <div class="flower-name">Orquídea</div>
+                    <div class="flower-desc">
+                        Las orquídeas son famosas por sus formas exóticas y delicadas. Tienen una gran diversidad de especies y son apreciadas por su elegancia y rareza.
+                    </div>
+                </div>
+            </div>
+            <div class="flower">
+                <img src="https://images.unsplash.com/photo-1465101178521-1e289f8c8d94?auto=format&fit=crop&w=600&q=80" alt="Dalia">
+                <div class="flower-info">
+                    <div class="flower-name">Dalia</div>
+                    <div class="flower-desc">
+                        La dalia es la flor nacional de México. Presenta una gran variedad de formas y colores, y simboliza la creatividad y el compromiso.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
